@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Instagram Followers Boost</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🔥 Instagram Followers Booster</h1>
+  <p class="tagline">Fast • Sexy • Colorful</p>
+
+  <input type="text" id="instaLink" placeholder="Paste Instagram Profile Link">
+  <button onclick="loadProfile()">Generate</button>
+
+  <div id="profile" class="hidden">
+    <img src="https://i.imgur.com/8Km9tLL.png" alt="profile">
+    <h2>@demo_user</h2>
+    <p>Followers: <span id="currentFollowers">1245</span></p>
+    <button class="boost" onclick="startProcess()">Increase Followers</button>
+  </div>
+
+  <div id="processing" class="hidden">
+    <p>⏳ Processing...</p>
+    <p>Followers Added: <span id="added">0</span>/20</p>
+  </div>
+
+  <footer>
+    Provided by <b>MURD Morad</b>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
